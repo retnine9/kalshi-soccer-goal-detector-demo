@@ -1,0 +1,15 @@
+{
+  "match_id": "Canadian Premier League:26SEP20HFXINT",
+  "competition": "Canadian Premier League",
+  "event_ticker": "26SEP20HFXINT",
+  "ticker_date": "2026-09-20",
+  "home": "HFX",
+  "away": "Inter Toronto",
+  "timeline_source": "fotmob",
+  "kickoff_us": 1789930800000000,
+  "full_time_us": null,
+  "second_half_us": null,
+  "span_start_us": 1789930200000000,
+  "span_end_us": 1789938900000000,
+  "book_source": "clickhouse"
+}

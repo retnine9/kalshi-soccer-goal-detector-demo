@@ -1,0 +1,15 @@
+{
+  "match_id": "Ta\u00e7a de Portugal:26SEP19IMOTON",
+  "competition": "Ta\u00e7a de Portugal",
+  "event_ticker": "26SEP19IMOTON",
+  "ticker_date": "2026-09-19",
+  "home": "Reg Time: Imortal DC",
+  "away": "Reg Time: Tondela",
+  "timeline_source": "fotmob",
+  "kickoff_us": 1789812000000000,
+  "full_time_us": null,
+  "second_half_us": null,
+  "span_start_us": 1789811400000000,
+  "span_end_us": 1789820100000000,
+  "book_source": "clickhouse"
+}
